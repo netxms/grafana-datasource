@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Security
+- Backend built with Go 1.27.4, fixing a vulnerability in the Go standard library HTTP server; updated the Grafana plugin SDK, Grafana packages and other dependencies
+
 ## [2.1.2] - 2026-11-16
 
 ### Security
